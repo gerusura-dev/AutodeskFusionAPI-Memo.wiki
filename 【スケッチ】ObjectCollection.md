@@ -1,4 +1,5 @@
 # ObjectCollection
+[Autodesk公式ドキュメント - ObjectCollection](https://help.autodesk.com/view/fusion360/ENU/?guid=GUID-ded8aff3-e42d-4354-9778-aa60172f788e "ObjectCollection Object")
 
 ## スケッチ間の交点を求める
 
